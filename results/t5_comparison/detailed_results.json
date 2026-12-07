@@ -1,0 +1,802 @@
+[
+    {
+        "id": "QA01",
+        "model": "base_t5",
+        "question": "How does banks' reliance on wholesale funding contribute to the international transmission of financial crises?",
+        "ground_truth": "Banks that rely heavily on wholesale funding are more vulnerable to liquidity shocks. During a crisis, disruptions in wholesale funding can cause larger declines in their stock returns and transmit financial stress across countries.",
+        "prediction": "as a source of vulnerability",
+        "source_document_id": "11771674",
+        "sources": [
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_6",
+                "score": 0.8706816711869632
+            },
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_1",
+                "score": 0.8600877779030904
+            },
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_47",
+                "score": 0.857588039576656
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 1.0,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.05128205128205128,
+            "rouge_l": 0.05128205128205128,
+            "latency_seconds": 0.9408
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.6487118005752563,
+            "context_precision_proxy": 0.8620689655172413
+        }
+    },
+    {
+        "id": "QA02",
+        "model": "base_t5",
+        "question": "What happened to global banks' stock returns during the three days following Lehman Brothers' bankruptcy?",
+        "ground_truth": "Banks worldwide experienced an abnormal return decline of approximately 2.9 percent. Banks with high wholesale funding dependence experienced an additional decline of about 2 percent compared with banks with low dependence.",
+        "prediction": "become negative in the pre - crisis period",
+        "source_document_id": "11771674",
+        "sources": [
+            {
+                "document_id": "13051446",
+                "chunk_id": "13051446_11",
+                "score": 0.7780124690079853
+            },
+            {
+                "document_id": "32327376",
+                "chunk_id": "32327376_29",
+                "score": 0.775558777737898
+            },
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_29",
+                "score": 0.7721157989348275
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.3333333333333333,
+            "mrr": 0.3333333333333333
+        },
+        "generation_metrics": {
+            "token_f1": 0.0,
+            "rouge_l": 0.0,
+            "latency_seconds": 0.1912
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.5865306854248047,
+            "context_precision_proxy": 0.9487179487179487
+        }
+    },
+    {
+        "id": "QA03",
+        "model": "base_t5",
+        "question": "Which country-level factors can reduce the vulnerability of wholesale-dependent banks to liquidity shocks?",
+        "ground_truth": "Higher deposit insurance coverage, larger international reserves and better financial regulation can reduce the vulnerability of wholesale-dependent banks to liquidity shocks.",
+        "prediction": "wholesale dependence",
+        "source_document_id": "11771674",
+        "sources": [
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_44",
+                "score": 0.8487495995031026
+            },
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_43",
+                "score": 0.843608741111805
+            },
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_48",
+                "score": 0.8397417535332361
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 1.0,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.08333333333333334,
+            "rouge_l": 0.08333333333333334,
+            "latency_seconds": 0.13
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 0.0,
+            "answer_relevancy_proxy": 0.0,
+            "context_precision_proxy": 0.0
+        }
+    },
+    {
+        "id": "QA04",
+        "model": "base_t5",
+        "question": "How can financial and banking integration affect the transmission of liquidity shocks?",
+        "ground_truth": "Greater financial and banking integration can amplify the transmission of liquidity shocks, particularly for banks that depend heavily on international wholesale funding.",
+        "prediction": "stronger when banks entered host markets via greenfield investment rather than m & a",
+        "source_document_id": "11771674",
+        "sources": [
+            {
+                "document_id": "29480356",
+                "chunk_id": "29480356_26",
+                "score": 0.8606450863104126
+            },
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_47",
+                "score": 0.8540851202922621
+            },
+            {
+                "document_id": "12808215",
+                "chunk_id": "12808215_31",
+                "score": 0.8397342181930925
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.3333333333333333,
+            "mrr": 0.5
+        },
+        "generation_metrics": {
+            "token_f1": 0.05714285714285715,
+            "rouge_l": 0.05714285714285715,
+            "latency_seconds": 0.3097
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.6757560968399048,
+            "context_precision_proxy": 0.9642857142857143
+        }
+    },
+    {
+        "id": "QA05",
+        "model": "base_t5",
+        "question": "What evidence suggests that liquidity-related financial distress affects the real economy?",
+        "ground_truth": "The paper finds evidence that distress among banks with high wholesale funding dependence following the Lehman event was associated with a contraction in their lending activity.",
+        "prediction": "some firms and households cannot easily substitute for bank loans and liquidity",
+        "source_document_id": "11771674",
+        "sources": [
+            {
+                "document_id": "28724101",
+                "chunk_id": "28724101_71",
+                "score": 0.8254704619691485
+            },
+            {
+                "document_id": "18412872",
+                "chunk_id": "18412872_36",
+                "score": 0.8247591141070971
+            },
+            {
+                "document_id": "25801185",
+                "chunk_id": "25801185_32",
+                "score": 0.8237079406906427
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 0.0,
+            "precision_at_k": 0.0,
+            "mrr": 0.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.0,
+            "rouge_l": 0.0,
+            "latency_seconds": 0.2077
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.682796835899353,
+            "context_precision_proxy": 0.9736842105263158
+        }
+    },
+    {
+        "id": "QA06",
+        "model": "base_t5",
+        "question": "What investment climate factors are associated with enterprise employment growth?",
+        "ground_truth": "Infrastructure services, access to finance, government regulations and governance are important factors associated with differences in enterprise employment growth.",
+        "prediction": "finance, infrastructure, governance and regulation",
+        "source_document_id": "11845326",
+        "sources": [
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_8",
+                "score": 0.8762429220525245
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_11",
+                "score": 0.8596755942350157
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_3",
+                "score": 0.8498272626290054
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 1.0,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.3333333333333333,
+            "rouge_l": 0.16666666666666666,
+            "latency_seconds": 0.1468
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.6195029616355896,
+            "context_precision_proxy": 0.8333333333333334
+        }
+    },
+    {
+        "id": "QA07",
+        "model": "base_t5",
+        "question": "Why can unreliable electricity infrastructure sometimes be associated with higher employment growth among micro-enterprises in Sub-Saharan Africa?",
+        "ground_truth": "Frequent power outages can encourage micro-enterprises to substitute labor for capital and adopt more labor-intensive production methods, which can increase employment even though productivity may remain a concern.",
+        "prediction": "inadequate access to finance",
+        "source_document_id": "11845326",
+        "sources": [
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_2",
+                "score": 0.8396606754774416
+            },
+            {
+                "document_id": "29809044",
+                "chunk_id": "29809044_8",
+                "score": 0.8385247237966736
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_1",
+                "score": 0.8374121809924944
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.6666666666666666,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.058823529411764705,
+            "rouge_l": 0.058823529411764705,
+            "latency_seconds": 0.1538
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.596567690372467,
+            "context_precision_proxy": 0.7916666666666666
+        }
+    },
+    {
+        "id": "QA08",
+        "model": "base_t5",
+        "question": "Why does improved access to finance have a smaller employment growth benefit for enterprises in Sub-Saharan Africa than in other developing regions?",
+        "ground_truth": "The positive association between access to finance and employment growth is smaller in Sub-Saharan Africa. Additional finance alone may not be sufficient because other investment climate constraints also need to be addressed.",
+        "prediction": "unreliable infrastructure services",
+        "source_document_id": "11845326",
+        "sources": [
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_1",
+                "score": 0.8617807622461866
+            },
+            {
+                "document_id": "18403525",
+                "chunk_id": "18403525_34",
+                "score": 0.8609748202258509
+            },
+            {
+                "document_id": "20166415",
+                "chunk_id": "20166415_1",
+                "score": 0.8421449145462607
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.3333333333333333,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.0,
+            "rouge_l": 0.0,
+            "latency_seconds": 0.178
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 0.0,
+            "answer_relevancy_proxy": 0.46034476161003113,
+            "context_precision_proxy": 0.8285714285714286
+        }
+    },
+    {
+        "id": "QA09",
+        "model": "base_t5",
+        "question": "What dataset did the study use to examine the relationship between investment climate and employment growth?",
+        "ground_truth": "The study used World Bank Enterprise Survey data covering approximately 86,000 enterprises across 104 countries, including around 17,000 enterprises in 31 Sub-Saharan African countries.",
+        "prediction": "enterprise - level data",
+        "source_document_id": "11845326",
+        "sources": [
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_3",
+                "score": 0.8410630302727742
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_12",
+                "score": 0.8310920042656041
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_8",
+                "score": 0.8310840572690957
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 1.0,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.13333333333333333,
+            "rouge_l": 0.13333333333333333,
+            "latency_seconds": 0.1226
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.6274195909500122,
+            "context_precision_proxy": 0.9444444444444444
+        }
+    },
+    {
+        "id": "QA10",
+        "model": "base_t5",
+        "question": "Why can average employment growth remain relatively high in Sub-Saharan Africa despite a weak investment climate?",
+        "ground_truth": "Some difficult investment climate conditions are associated with higher employment growth among micro-enterprises, offsetting weaker growth among larger enterprises. However, this may increase the concentration of employment in less productive, labor-intensive businesses.",
+        "prediction": "to examine the impact of the investment climate on employment growth",
+        "source_document_id": "11845326",
+        "sources": [
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_0",
+                "score": 0.8686682861478927
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_3",
+                "score": 0.8571558617388687
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_1",
+                "score": 0.8471342417776505
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 1.0,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.26666666666666666,
+            "rouge_l": 0.17777777777777776,
+            "latency_seconds": 0.2047
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.8126616477966309,
+            "context_precision_proxy": 0.782608695652174
+        }
+    },
+    {
+        "id": "QA01",
+        "model": "trained_t5",
+        "question": "How does banks' reliance on wholesale funding contribute to the international transmission of financial crises?",
+        "ground_truth": "Banks that rely heavily on wholesale funding are more vulnerable to liquidity shocks. During a crisis, disruptions in wholesale funding can cause larger declines in their stock returns and transmit financial stress across countries.",
+        "prediction": "as a source of vulnerability",
+        "source_document_id": "11771674",
+        "sources": [
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_6",
+                "score": 0.8706816711869632
+            },
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_1",
+                "score": 0.8600877779030904
+            },
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_47",
+                "score": 0.857588039576656
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 1.0,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.05128205128205128,
+            "rouge_l": 0.05128205128205128,
+            "latency_seconds": 0.1392
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.6487118005752563,
+            "context_precision_proxy": 0.8620689655172413
+        }
+    },
+    {
+        "id": "QA02",
+        "model": "trained_t5",
+        "question": "What happened to global banks' stock returns during the three days following Lehman Brothers' bankruptcy?",
+        "ground_truth": "Banks worldwide experienced an abnormal return decline of approximately 2.9 percent. Banks with high wholesale funding dependence experienced an additional decline of about 2 percent compared with banks with low dependence.",
+        "prediction": "become negative in the pre - crisis period",
+        "source_document_id": "11771674",
+        "sources": [
+            {
+                "document_id": "13051446",
+                "chunk_id": "13051446_11",
+                "score": 0.7780124690079853
+            },
+            {
+                "document_id": "32327376",
+                "chunk_id": "32327376_29",
+                "score": 0.775558777737898
+            },
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_29",
+                "score": 0.7721157989348275
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.3333333333333333,
+            "mrr": 0.3333333333333333
+        },
+        "generation_metrics": {
+            "token_f1": 0.0,
+            "rouge_l": 0.0,
+            "latency_seconds": 0.167
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.5865306854248047,
+            "context_precision_proxy": 0.9487179487179487
+        }
+    },
+    {
+        "id": "QA03",
+        "model": "trained_t5",
+        "question": "Which country-level factors can reduce the vulnerability of wholesale-dependent banks to liquidity shocks?",
+        "ground_truth": "Higher deposit insurance coverage, larger international reserves and better financial regulation can reduce the vulnerability of wholesale-dependent banks to liquidity shocks.",
+        "prediction": "wholesale dependence",
+        "source_document_id": "11771674",
+        "sources": [
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_44",
+                "score": 0.8487495995031026
+            },
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_43",
+                "score": 0.843608741111805
+            },
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_48",
+                "score": 0.8397417535332361
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 1.0,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.08333333333333334,
+            "rouge_l": 0.08333333333333334,
+            "latency_seconds": 0.1058
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 0.0,
+            "answer_relevancy_proxy": 0.0,
+            "context_precision_proxy": 0.0
+        }
+    },
+    {
+        "id": "QA04",
+        "model": "trained_t5",
+        "question": "How can financial and banking integration affect the transmission of liquidity shocks?",
+        "ground_truth": "Greater financial and banking integration can amplify the transmission of liquidity shocks, particularly for banks that depend heavily on international wholesale funding.",
+        "prediction": "the nature of the shock",
+        "source_document_id": "11771674",
+        "sources": [
+            {
+                "document_id": "29480356",
+                "chunk_id": "29480356_26",
+                "score": 0.8606450863104126
+            },
+            {
+                "document_id": "11771674",
+                "chunk_id": "11771674_47",
+                "score": 0.8540851202922621
+            },
+            {
+                "document_id": "12808215",
+                "chunk_id": "12808215_31",
+                "score": 0.8397342181930925
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.3333333333333333,
+            "mrr": 0.5
+        },
+        "generation_metrics": {
+            "token_f1": 0.14814814814814814,
+            "rouge_l": 0.14814814814814814,
+            "latency_seconds": 0.1758
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 0.0,
+            "answer_relevancy_proxy": 0.6252775192260742,
+            "context_precision_proxy": 0.9642857142857143
+        }
+    },
+    {
+        "id": "QA05",
+        "model": "trained_t5",
+        "question": "What evidence suggests that liquidity-related financial distress affects the real economy?",
+        "ground_truth": "The paper finds evidence that distress among banks with high wholesale funding dependence following the Lehman event was associated with a contraction in their lending activity.",
+        "prediction": "moral hazard",
+        "source_document_id": "11771674",
+        "sources": [
+            {
+                "document_id": "28724101",
+                "chunk_id": "28724101_71",
+                "score": 0.8254704619691485
+            },
+            {
+                "document_id": "18412872",
+                "chunk_id": "18412872_36",
+                "score": 0.8247591141070971
+            },
+            {
+                "document_id": "25801185",
+                "chunk_id": "25801185_32",
+                "score": 0.8237079406906427
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 0.0,
+            "precision_at_k": 0.0,
+            "mrr": 0.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.0,
+            "rouge_l": 0.0,
+            "latency_seconds": 0.248
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 0.0,
+            "answer_relevancy_proxy": 0.0,
+            "context_precision_proxy": 0.0
+        }
+    },
+    {
+        "id": "QA06",
+        "model": "trained_t5",
+        "question": "What investment climate factors are associated with enterprise employment growth?",
+        "ground_truth": "Infrastructure services, access to finance, government regulations and governance are important factors associated with differences in enterprise employment growth.",
+        "prediction": "finance, infrastructure, governance and regulation",
+        "source_document_id": "11845326",
+        "sources": [
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_8",
+                "score": 0.8762429220525245
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_11",
+                "score": 0.8596755942350157
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_3",
+                "score": 0.8498272626290054
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 1.0,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.3333333333333333,
+            "rouge_l": 0.16666666666666666,
+            "latency_seconds": 0.1726
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.6195029616355896,
+            "context_precision_proxy": 0.8333333333333334
+        }
+    },
+    {
+        "id": "QA07",
+        "model": "trained_t5",
+        "question": "Why can unreliable electricity infrastructure sometimes be associated with higher employment growth among micro-enterprises in Sub-Saharan Africa?",
+        "ground_truth": "Frequent power outages can encourage micro-enterprises to substitute labor for capital and adopt more labor-intensive production methods, which can increase employment even though productivity may remain a concern.",
+        "prediction": "inadequate access to finance",
+        "source_document_id": "11845326",
+        "sources": [
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_2",
+                "score": 0.8396606754774416
+            },
+            {
+                "document_id": "29809044",
+                "chunk_id": "29809044_8",
+                "score": 0.8385247237966736
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_1",
+                "score": 0.8374121809924944
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.6666666666666666,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.058823529411764705,
+            "rouge_l": 0.058823529411764705,
+            "latency_seconds": 0.1821
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.596567690372467,
+            "context_precision_proxy": 0.7916666666666666
+        }
+    },
+    {
+        "id": "QA08",
+        "model": "trained_t5",
+        "question": "Why does improved access to finance have a smaller employment growth benefit for enterprises in Sub-Saharan Africa than in other developing regions?",
+        "ground_truth": "The positive association between access to finance and employment growth is smaller in Sub-Saharan Africa. Additional finance alone may not be sufficient because other investment climate constraints also need to be addressed.",
+        "prediction": "unreliable infrastructure services",
+        "source_document_id": "11845326",
+        "sources": [
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_1",
+                "score": 0.8617807622461866
+            },
+            {
+                "document_id": "18403525",
+                "chunk_id": "18403525_34",
+                "score": 0.8609748202258509
+            },
+            {
+                "document_id": "20166415",
+                "chunk_id": "20166415_1",
+                "score": 0.8421449145462607
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.3333333333333333,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.0,
+            "rouge_l": 0.0,
+            "latency_seconds": 0.2314
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 0.0,
+            "answer_relevancy_proxy": 0.46034476161003113,
+            "context_precision_proxy": 0.8285714285714286
+        }
+    },
+    {
+        "id": "QA09",
+        "model": "trained_t5",
+        "question": "What dataset did the study use to examine the relationship between investment climate and employment growth?",
+        "ground_truth": "The study used World Bank Enterprise Survey data covering approximately 86,000 enterprises across 104 countries, including around 17,000 enterprises in 31 Sub-Saharan African countries.",
+        "prediction": "enterprise - level data",
+        "source_document_id": "11845326",
+        "sources": [
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_3",
+                "score": 0.8410630302727742
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_12",
+                "score": 0.8310920042656041
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_8",
+                "score": 0.8310840572690957
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 1.0,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.13333333333333333,
+            "rouge_l": 0.13333333333333333,
+            "latency_seconds": 0.1347
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.6274195909500122,
+            "context_precision_proxy": 0.9444444444444444
+        }
+    },
+    {
+        "id": "QA10",
+        "model": "trained_t5",
+        "question": "Why can average employment growth remain relatively high in Sub-Saharan Africa despite a weak investment climate?",
+        "ground_truth": "Some difficult investment climate conditions are associated with higher employment growth among micro-enterprises, offsetting weaker growth among larger enterprises. However, this may increase the concentration of employment in less productive, labor-intensive businesses.",
+        "prediction": "to examine the impact of the investment climate on employment growth",
+        "source_document_id": "11845326",
+        "sources": [
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_0",
+                "score": 0.8686682861478927
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_3",
+                "score": 0.8571558617388687
+            },
+            {
+                "document_id": "11845326",
+                "chunk_id": "11845326_1",
+                "score": 0.8471342417776505
+            }
+        ],
+        "retrieval_metrics": {
+            "recall_at_k": 1.0,
+            "precision_at_k": 1.0,
+            "mrr": 1.0
+        },
+        "generation_metrics": {
+            "token_f1": 0.26666666666666666,
+            "rouge_l": 0.17777777777777776,
+            "latency_seconds": 0.2089
+        },
+        "rag_metrics": {
+            "faithfulness_proxy": 1.0,
+            "answer_relevancy_proxy": 0.8126616477966309,
+            "context_precision_proxy": 0.782608695652174
+        }
+    }
+]

@@ -1,0 +1,11 @@
+id,base_prediction,trained_prediction,exact_match,base_token_f1,trained_token_f1,base_rouge_l,trained_rouge_l
+QA01,as a source of vulnerability,as a source of vulnerability,True,0.05128205128205128,0.05128205128205128,0.05128205128205128,0.05128205128205128
+QA02,become negative in the pre - crisis period,become negative in the pre - crisis period,True,0.0,0.0,0.0,0.0
+QA03,wholesale dependence,wholesale dependence,True,0.08333333333333334,0.08333333333333334,0.08333333333333334,0.08333333333333334
+QA04,stronger when banks entered host markets via greenfield investment rather than m & a,the nature of the shock,False,0.05714285714285715,0.14814814814814814,0.05714285714285715,0.14814814814814814
+QA05,some firms and households cannot easily substitute for bank loans and liquidity,moral hazard,False,0.0,0.0,0.0,0.0
+QA06,"finance, infrastructure, governance and regulation","finance, infrastructure, governance and regulation",True,0.3333333333333333,0.3333333333333333,0.16666666666666666,0.16666666666666666
+QA07,inadequate access to finance,inadequate access to finance,True,0.058823529411764705,0.058823529411764705,0.058823529411764705,0.058823529411764705
+QA08,unreliable infrastructure services,unreliable infrastructure services,True,0.0,0.0,0.0,0.0
+QA09,enterprise - level data,enterprise - level data,True,0.13333333333333333,0.13333333333333333,0.13333333333333333,0.13333333333333333
+QA10,to examine the impact of the investment climate on employment growth,to examine the impact of the investment climate on employment growth,True,0.26666666666666666,0.26666666666666666,0.17777777777777776,0.17777777777777776

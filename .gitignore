@@ -2,3 +2,13 @@
 models/
 logs/
 data/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local README backup
+README_backup.md

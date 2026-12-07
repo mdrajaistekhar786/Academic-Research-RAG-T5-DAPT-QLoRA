@@ -1,0 +1,83 @@
+
+[
+  {
+    "id": "QA01",
+    "question": "How does banks' reliance on wholesale funding contribute to the international transmission of financial crises?",
+    "ground_truth": "Banks that rely heavily on wholesale funding are more vulnerable to liquidity shocks. During a crisis, disruptions in wholesale funding can cause larger declines in their stock returns and transmit financial stress across countries.",
+    "source_document_id": "11771674",
+    "source_title": "When the Rivers Run Dry: Liquidity and the Use of Wholesale Funds in the Transmission of the U.S. Subprime Crisis",
+    "type": "conceptual"
+  },
+  {
+    "id": "QA02",
+    "question": "What happened to global banks' stock returns during the three days following Lehman Brothers' bankruptcy?",
+    "ground_truth": "Banks worldwide experienced an abnormal return decline of approximately 2.9 percent. Banks with high wholesale funding dependence experienced an additional decline of about 2 percent compared with banks with low dependence.",
+    "source_document_id": "11771674",
+    "source_title": "When the Rivers Run Dry: Liquidity and the Use of Wholesale Funds in the Transmission of the U.S. Subprime Crisis",
+    "type": "numerical"
+  },
+  {
+    "id": "QA03",
+    "question": "Which country-level factors can reduce the vulnerability of wholesale-dependent banks to liquidity shocks?",
+    "ground_truth": "Higher deposit insurance coverage, larger international reserves and better financial regulation can reduce the vulnerability of wholesale-dependent banks to liquidity shocks.",
+    "source_document_id": "11771674",
+    "source_title": "When the Rivers Run Dry: Liquidity and the Use of Wholesale Funds in the Transmission of the U.S. Subprime Crisis",
+    "type": "factual"
+  },
+  {
+    "id": "QA04",
+    "question": "How can financial and banking integration affect the transmission of liquidity shocks?",
+    "ground_truth": "Greater financial and banking integration can amplify the transmission of liquidity shocks, particularly for banks that depend heavily on international wholesale funding.",
+    "source_document_id": "11771674",
+    "source_title": "When the Rivers Run Dry: Liquidity and the Use of Wholesale Funds in the Transmission of the U.S. Subprime Crisis",
+    "type": "explanatory"
+  },
+  {
+    "id": "QA05",
+    "question": "What evidence suggests that liquidity-related financial distress affects the real economy?",
+    "ground_truth": "The paper finds evidence that distress among banks with high wholesale funding dependence following the Lehman event was associated with a contraction in their lending activity.",
+    "source_document_id": "11771674",
+    "source_title": "When the Rivers Run Dry: Liquidity and the Use of Wholesale Funds in the Transmission of the U.S. Subprime Crisis",
+    "type": "analytical"
+  },
+  {
+    "id": "QA06",
+    "question": "What investment climate factors are associated with enterprise employment growth?",
+    "ground_truth": "Infrastructure services, access to finance, government regulations and governance are important factors associated with differences in enterprise employment growth.",
+    "source_document_id": "11845326",
+    "source_title": "The Impact of the Investment Climate on Employment Growth",
+    "type": "factual"
+  },
+  {
+    "id": "QA07",
+    "question": "Why can unreliable electricity infrastructure sometimes be associated with higher employment growth among micro-enterprises in Sub-Saharan Africa?",
+    "ground_truth": "Frequent power outages can encourage micro-enterprises to substitute labor for capital and adopt more labor-intensive production methods, which can increase employment even though productivity may remain a concern.",
+    "source_document_id": "11845326",
+    "source_title": "The Impact of the Investment Climate on Employment Growth",
+    "type": "explanatory"
+  },
+  {
+    "id": "QA08",
+    "question": "Why does improved access to finance have a smaller employment growth benefit for enterprises in Sub-Saharan Africa than in other developing regions?",
+    "ground_truth": "The positive association between access to finance and employment growth is smaller in Sub-Saharan Africa. Additional finance alone may not be sufficient because other investment climate constraints also need to be addressed.",
+    "source_document_id": "11845326",
+    "source_title": "The Impact of the Investment Climate on Employment Growth",
+    "type": "comparative"
+  },
+  {
+    "id": "QA09",
+    "question": "What dataset did the study use to examine the relationship between investment climate and employment growth?",
+    "ground_truth": "The study used World Bank Enterprise Survey data covering approximately 86,000 enterprises across 104 countries, including around 17,000 enterprises in 31 Sub-Saharan African countries.",
+    "source_document_id": "11845326",
+    "source_title": "The Impact of the Investment Climate on Employment Growth",
+    "type": "numerical"
+  },
+  {
+    "id": "QA10",
+    "question": "Why can average employment growth remain relatively high in Sub-Saharan Africa despite a weak investment climate?",
+    "ground_truth": "Some difficult investment climate conditions are associated with higher employment growth among micro-enterprises, offsetting weaker growth among larger enterprises. However, this may increase the concentration of employment in less productive, labor-intensive businesses.",
+    "source_document_id": "11845326",
+    "source_title": "The Impact of the Investment Climate on Employment Growth",
+    "type": "analytical"
+  }
+]
