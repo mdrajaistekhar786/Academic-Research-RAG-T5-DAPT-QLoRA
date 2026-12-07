@@ -1,4 +1,4 @@
-# Scalable  RAG and Domain Adaptation System
+# Academic Research RAG with T5 Domain Adaptation: Full-Weight Fine-Tuning & QLoRA
 
 An end-to-end research project exploring how **Domain-Adaptive Pretraining (DAPT), vector retrieval, and knowledge graphs** can work together to improve information retrieval and question answering over academic documents.
 
